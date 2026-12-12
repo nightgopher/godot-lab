@@ -2,6 +2,8 @@
 
 用 Godot 和 GDScript 学做 2D 游戏。每个项目都从一个能玩的小目标开始，逐步练习生存挑战、格子塔防、宠物对战和地图探索。
 
+[阅读配套教程](https://hwj123hwj.asia/blog/godot-01-firefly-night/) · [下载教程对应的工程 ZIP](https://github.com/nightgopher/godot-lab/archive/2aeae278bcb1a133da33d476cf131ee418da13c1.zip)
+
 第一款游戏 [《萤火守夜》](games/01-survivor/) 已收录。用 Godot 4.8 打开它，带小兔在林间守住 45 秒。
 
 [![萤火守夜游戏画面](games/01-survivor/docs/gameplay.png)](games/01-survivor/)

@@ -2,6 +2,8 @@
 
 一只提灯的兔子，一块林间空地，45 秒后天亮。靠走位让夜灵留在灯光范围内，又别让它们碰到你。
 
+[阅读配套教程](https://hwj123hwj.asia/blog/godot-01-firefly-night/) · [下载教程对应的工程 ZIP](https://github.com/nightgopher/godot-lab/archive/2aeae278bcb1a133da33d476cf131ee418da13c1.zip)
+
 ![萤火守夜实机画面，蓄能结束时灯光驱散夜灵](docs/gameplay.png)
 
 ## 开始游戏
