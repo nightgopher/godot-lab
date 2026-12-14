@@ -3,7 +3,12 @@
   'use strict';
   const hostname = 'play.hwj123hwj.asia';
   const website = '5b9e02ac-5bff-431b-b19c-5db4c0ea9178';
-  if (location.hostname !== hostname || navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
+  function excluded() {
+    try {
+      return (document.cookie || '').split(';').some(part => part.trim() === '__Secure-hwj_stats_off=1');
+    } catch { return true; }
+  }
+  if (location.hostname !== hostname || excluded() || navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
   const games = ['firefly', 'bakery', 'deepfront'];
   const section = location.pathname.split('/')[1];
   const game = games.includes(section) ? section : '';
@@ -15,6 +20,7 @@
   const utm = Object.hasOwn(channel, source) ? '?utm_source=' + channel[source] : '';
   let disabled = false;
   async function send(name, data) {
+    if (excluded()) disabled = true; // A setting changed in a different tab.
     if (disabled) return;
     try {
       const payload = {website, hostname, url:url + utm, title:document.title, referrer, language:navigator.language};
