@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>云朵面包房 · 在线试玩 · 万事屋不打烊</title><meta name="description" content="从八张伙伴卡中选六张，布置吐司猫防线，在三座岛上守住五波进攻。">
+<meta name="theme-color" content="#0c1018">
+<link rel="canonical" href="https://nightgopher.github.io/godot-lab/bakery/"><link rel="icon" href="../icon.svg">
+<meta property="og:type" content="website"><meta property="og:title" content="云朵面包房 · 在线试玩 · 万事屋不打烊">
+<meta property="og:description" content="从八张伙伴卡中选六张，布置吐司猫防线，在三座岛上守住五波进攻。"><meta property="og:image" content="https://nightgopher.github.io/godot-lab/bakery/cover.png">
+<meta property="og:url" content="https://nightgopher.github.io/godot-lab/bakery/"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../arcade.css"></head>
+<body class="play bakery" style="--accent:#ffd084"><header><a class="brand" href="../"><svg viewBox="0 0 32 28" width="32" height="28" fill="currentColor" aria-hidden="true"><path d="M4 0h4v4H4zm20 0h4v4h-4zM8 4h4v4H8zm12 0h4v4h-4zM4 8h24v4h4v12h-4v-4h-4v4h4v4h-8v-4h-8v4H4v-4h4v-4H4v4H0V12h4z"/><path fill="#0a1119" d="M8 12h4v4H8zm12 0h4v4h-4z"/></svg>万事屋不打烊<span>/</span>游戏厅</a>
+<nav><a href="https://github.com/nightgopher/godot-lab/releases/tag/playtest-01" target="_blank" rel="noopener">桌面版下载 ↗</a><a href="https://github.com/nightgopher/godot-lab" target="_blank" rel="noopener">GitHub ↗</a></nav></header>
+<main style="--ratio: 1200/750; --max: 1200px"><div class="row"><a href="../" class="back" title="返回游戏厅">←</a><h1>云朵面包房</h1><small>格子塔防</small>
+ <button id="full" title="切换全屏"><svg height="17" width="17" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="2"><path d="M7 2H2V7 M13 2H18V7 M2 13V18H7 M18 13V18H13"/></svg>全屏</button></div>
+ <section id="screen"><div id="frame"><canvas id="canvas" width="1200" height="750" tabindex="0" aria-label="云朵面包房游戏"></canvas>
+ <div id="loading"><b>云朵面包房</b><div class="track"><div id="bar"></div></div><span id="status" role="status">正在载入游戏…</span><a hidden id="retry" href="./">重新加载</a></div>
+ <div id="pad"><div id="look"></div><div id="stick"><i></i></div><button data-tap="pause" class="hold">Ⅱ</button>
+ <button data-hold="draw" class="draw">画线</button>
+ <button data-hold="fire" class="fire">攻击</button><button data-hold="use" class="use">互动</button>
+ <button data-tap="dive" class="dive">飞扑</button><button data-tap="support" class="support">支援</button>
+ <button data-tap="switch" class="switch">切换</button><button data-tap="charge" class="charge">充能</button><button data-tap="map" class="map">地图</button></div><button id="exitFull" hidden>退出全屏</button><div id="lock" hidden>点击画面控制视角</div></div></section>
+ <div class="tips"><b>点击出发</b><span>单击卡牌和格子布阵 / 空格 开波 / F 倍速 / Esc 暂停</span><span class="mobile">建议横屏 · 点选伙伴再点格子放置，点击蜂蜜收集热力。</span></div>
+ <div class="more"><p>从八张伙伴卡中选六张，布置吐司猫防线，在三座岛上守住五波进攻。</p><nav><a href="../firefly/">萤火守夜 ↗</a><a href="../deepfront/">深空远征：虫潮 ↗</a></nav></div></main>
+ <script src="../engine/index.js"></script><script id="config" type="application/json">{"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"../engine/index","experimentalVK":false,"fileSizes":{"../engine/index.wasm":32012415,"game.pck":2362848},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"mainPack":"game.pck"}</script><script src="../play.js"></script>
+<footer><span>万事屋不打烊 · GODOT LAB</span><nav><a href="../licenses/Godot-LICENSE.txt">Godot 4.8</a><a href="../licenses/Godot-COPYRIGHT.txt">第三方许可</a><a href="../licenses/NotoSansSC-OFL.txt">字体许可</a></nav></footer></body></html>
