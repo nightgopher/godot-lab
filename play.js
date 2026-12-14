@@ -110,9 +110,10 @@ async function run(){
     onPrintError:message=>{console.error(message);if(/ERROR:|SCRIPT ERROR|Failed to load/i.test(message))canvas.dataset.error=message.slice(0,300)}
   });
   canvas.focus({preventScroll:true});
-  requestAnimationFrame(()=>requestAnimationFrame(()=>{el('loading').hidden=true;canvas.dataset.ready='yes'}));
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{el('loading').hidden=true;canvas.dataset.ready='yes';window.arcadeStats?.load('ready')}));
 }
 run().catch(err=>{
+  window.arcadeStats?.load(err.message?.startsWith('此浏览') ? 'unsupported' : 'startup');
   console.error(err);el('retry').hidden=false;
   el('status').textContent=err.message?.startsWith("此浏览")?err.message:"加载中断，请刷新重试，或用电脑浏览器打开。";
 });
