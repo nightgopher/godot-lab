@@ -1,0 +1,57 @@
+main { max-width: 1090px }
+.lead { padding:clamp(28px,5vh,56px) 0 22px }
+.lead h1 { font-size:clamp(35px,4vw,52px); letter-spacing:-1px }
+.notice { display:flex; gap:16px; align-items:baseline; border-left:3px solid #ffd084; padding:10px 16px; background:#ffc4620c; color:#d6d5cd; font-size:14px; line-height:1.75 }
+.notice b { flex:none; color:#ffd084 }
+.games { display:grid; gap:22px; grid-template-columns:1fr 1fr; margin:28px 0 32px }
+article { scroll-margin:20px; border-radius:17px; background:linear-gradient(120deg,color-mix(in srgb,var(--accent) 6%,#141d26),#141d26 60%); border:1px solid #ffffff21; padding:22px }
+article:target { border-color:var(--accent) }
+.preview { display:flex; align-items:center; gap:22px; margin-bottom:22px }
+.preview img { width:42%; max-width:208px; height:auto; border-radius:9px; box-shadow:0 5px 14px #0003 }
+.preview h2 { font-size:clamp(21px,2.1vw,27px); margin:7px 0 11px; letter-spacing:-.5px }
+.online,section a,.firefly span:last-child { font-size:14px; color:var(--accent); font-weight:600 }
+.online:hover,section a:hover,.firefly:hover span:last-child { text-decoration:underline; text-underline-offset:4px }
+.files { display:grid; gap:10px }
+.file { padding:14px 16px; display:flex; gap:13px; align-items:center; border:1px solid #ffffff18; border-radius:10px; background:#0c131b; font-size:16px; font-weight:650; transition:background .16s,border-color .16s }
+.file:hover,.file:focus-visible { background:color-mix(in srgb,var(--accent) 7%,#0c131b); border-color:var(--accent) }
+.file svg { width:21px; height:21px; flex:none; color:var(--accent) }
+em,.size { font-size:13px; font-weight:400; font-style:normal; color:#b8c4cf }
+em { margin-left:6px }
+.size { margin-left:auto; font-variant-numeric:tabular-nums; white-space:nowrap }
+section h2 { font-size:21px; margin-bottom:10px }
+section p { line-height:1.9; color:#bcc9d1; font-size:14px }
+section b { color:#ecf0ef }
+code { color:#e0e6eb }
+.firefly { display:flex; align-items:center; gap:16px; border-top:1px solid #ffffff18; margin-top:24px; padding-top:24px; font-size:18px; font-weight:650; --accent:#95f0bc }
+.firefly span:last-child { margin-left:auto }
+.firefly img { border-radius:6px }
+:focus-visible { outline:2px solid var(--accent); outline-offset:3px }
+@media(max-width:1010px) {
+  article { padding:16px }
+  .preview { gap:14px; margin-bottom:16px }
+  .preview img { width:39% }
+  .file { gap:9px; padding:13px 12px }
+}
+@media(max-width:850px) {
+  main { max-width:510px }
+  .games { grid-template-columns:1fr; gap:16px; margin:22px 0 }
+  .notice { display:block; padding:9px 13px }
+  .preview h2 { font-size:clamp(18px,4.9vw,23px) }
+  section p { margin-bottom:7px }
+}
+@media(max-width:480px) {
+  .preview small { font-size:10px; letter-spacing:0 }
+  .preview h2 { margin:5px 0 }
+  .file em,.firefly em { display:block; margin:3px 0 0; font-size:12px }
+  .file { padding:10px; font-size:15px }
+  .firefly { gap:10px; font-size:16px }
+  .firefly img { width:64px; height:auto }
+}
+@media(max-width:365px) {
+  .preview img { width:33% }
+  .preview { gap:9px }
+  .file { gap:6px }
+  .file .size { font-size:12px }
+  header .brand { font-size:12px; gap:5px }
+  header nav { font-size:12px }
+}
