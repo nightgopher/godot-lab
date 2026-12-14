@@ -1,4 +1,6 @@
 'use strict';
+// Godot expects this interface even when privacy settings or a blocker skip analytics.
+window.arcadeStats ??= {load() {}, signalGame() {}};
 const el = id => document.getElementById(id);
 const canvas=el('canvas'), screenBox=el('screen'), pad=el('pad'), stick=el('stick');
 const cfg=JSON.parse(el('config').textContent);
